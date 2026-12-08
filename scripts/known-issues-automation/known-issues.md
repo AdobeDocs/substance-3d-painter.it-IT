@@ -10,9 +10,9 @@ helpx_tags: ""
 title: Problemi noti
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 08fc43babcb6f7a9be61508748c4068b6bd0c8b6
+source-git-commit: b3f1628354631ca5297217cac7895b242f8b9392
 workflow-type: tm+mt
-source-wordcount: '932'
+source-wordcount: '1010'
 ht-degree: 0%
 ---
 
@@ -24,19 +24,27 @@ Questa pagina elenca tutti i problemi noti attivi presenti nella versione 12.2.0
 * L&#39;interpretazione del suffisso `[Baking]` corrispondente per nome è errata
 * Le cuciture Uv di `[Baking]` non vengono visualizzate dopo la reimportazione di mes
 * `[Baking]` artefatti di tipo griglia con alcune impostazioni
+* `[Baking]` Fori della geometria della gabbia quando si dipinge su un&#39;Isola UV
+* `[Baking]` Gabbia scompare quando si passa dalla modalità Gabbia Pittura alla modalità Automatica
+
+* `[Engine]` Errore durante l&#39;utilizzo di Materiali avanzati se il set di texture non ha una porzione 1001
+* `[Engine]` Colorazione con lo strumento Clona /Clone in colori di scorrimento canale normale non corretta
+* La maschera Geometria `[Engine]` mostra artefatti ai bordi UV con livelli istanziati
+* Il dispositivo GPU `[Engine]` è andato perso durante il ricalcolo di Pila livelli specifica
+* `[Engine]` Problemi di colore con i canali utente utilizzati nei filtri personalizzati utilizzando il punto di ancoraggio
 
 * `[Substance]` Diversi errori ortografici nelle risorse
 * `[Substance]` condizione di spazio vuoto interrotto per visibilità
 * Il caricamento di `[Substance]` predefiniti per alcuni materiali richiede troppo tempo
 * `[Substance]`: impossibile importare la risorsa con utilizzi misti
 
-* `[Engine]` Errore durante l&#39;utilizzo di Materiali avanzati se il set di texture non ha una porzione 1001
-* `[Engine]` Colorazione con lo strumento Clona /Clone in colori di scorrimento canale normale non corretta
-* La maschera Geometria `[Engine]` mostra artefatti ai bordi UV con livelli istanziati
-
 * `[Color Management]` Associazioni incompatibili con il generatore non utilizzate nella maschera
 * L&#39;output del filtro `[Color Management]` non viene considerato correttamente
 * Le conversioni di `[Color Management]` dello spazio cromatico HDR con ACE su Linux producono colori bloccati
+
+* `[Mac]` `[OpenPBR]` artifact Texture nella finestra della vista con valori di scala del raggio sottosuperficie specifici
+* `[Mac]` `[Baking]` Problema di prestazioni nella finestra della vista in modalità di eseguita i baking con il disegno a gabbia
+* `[Mac]` Il filtro Mipmap da Texture nelle impostazioni di visualizzazione non ha alcun effetto
 
 * Le risorse `[Shelf]` ottengono l&#39;utilizzo errato se inserite in una cartella con un nome specifico
 * `[Shelf]` `[Substance]` Dati utente non considerati per la generazione della miniatura di shelf
@@ -47,6 +55,9 @@ Questa pagina elenca tutti i problemi noti attivi presenti nella versione 12.2.0
 * `[Scripting]` `[Javascript]` Errore di battitura &quot;disabilitato&quot; durante la specifica del parametro di dithering nelle funzioni di esportazione
 * `[Scripting]` `[Python]` Vari errori di battitura nel modulo substance_painter.project
 
+* `[Export]` esportazioni GLTF con dimensioni errate
+* `[Export]` Sbsar esportato da un progetto utilizzando OpenPBR end-up con utilizzi ASM
+
 * La fusione di `[Path]` Height di più percorsi può causare artefatti
 * `[Path]` problema di visibilità della selezione quadrata blu
 
@@ -56,8 +67,8 @@ Questa pagina elenca tutti i problemi noti attivi presenti nella versione 12.2.0
 * `[Viewport]` Ritardo del cursore nella parte inferiore della finestra della vista della modalità di esegue i baking
 * `[Viewport]` Il trascinamento della selezione di riempimento poligono da una finestra all&#39;altra può causare ritardi nella finestra della vista
 
-* `[Cage Painting]` Fori della geometria della gabbia quando si dipinge su un&#39;Isola UV
-* `[Cage Painting]` problema di prestazioni nella finestra della vista in modalità di esegue i baking in Mac
+* `[Python]` Alcune funzioni obsolete generano un avviso ma non indicano il nome
+* `[Python]` `[Documentation]` Nomi di canali errati elencati nella classe OpenPBR11
 
 * `[gltf]`: impossibile aprire i file esportati tramite l&#39;Esportazione di Babilonia
 * `[Displacement]` difetto durante il disegno
@@ -79,7 +90,6 @@ Questa pagina elenca tutti i problemi noti attivi presenti nella versione 12.2.0
 * `[UV Tile sequence]` mappe posizione non importate correttamente
 * La maschera di combinazione per `[UVTiles]` Height non viene aggiornata con la maschera Porzione UV
 * `[Import]` Impossibile importare il file obj con valori &quot;nan&quot;
-* `[Export]` esportazioni GLTF con dimensioni errate
 * Il nome `[Texture Set]` può essere vuoto
 * `[Layer stack]` Copia nella maschera passa alla modalità materiale
 * `[UI]` Errore di battitura nelle impostazioni del creatore pennelli
@@ -101,11 +111,10 @@ Questa pagina elenca tutti i problemi noti attivi presenti nella versione 12.2.0
 * `[FBX]` problemi di scala
 * È possibile selezionare `[Texture set list]` Porzioni UV contemporaneamente a un set di texture
 * `[Paint Properties]` Il clic con il pulsante destro del mouse nella finestra Proprietà pittura non apre il menu popup predefinito
-* `[MACOS]` `[Subsurface Scattering]` Rumore di memoria con alcuni valori di Scala raggio SS
-* `[Mac]` Il filtro Mipmap da Texture nelle impostazioni di visualizzazione non ha alcun effetto
 * Il popup di salvataggio di `[Project]` viene visualizzato alla chiusura anche quando il progetto non è stato modificato
 * `[Library]` Painter può bloccarsi durante la generazione delle miniature delle mappe dell&#39;ambiente
 * `[Windows]` `[Nvidia]` La generazione di pennelli e anteprime di materiale può portare a un TDR.
+* `[Mesh import]` Bitangent non corretti non identificati
 * Le risorse non quadrate vengono allungamento quando vengono utilizzate negli slot del canale del pennello
 * Impossibile decodificare la sostanza
 * Gli UV non perfettamente sovrapposti possono creare artefatti
@@ -124,7 +133,7 @@ Questa pagina elenca tutti i problemi noti attivi presenti nella versione 12.2.0
 * Le modifiche dei parametri del pennello dalla barra degli strumenti contestuale non vengono visualizzate nella cronologia
 * Impossibile rinominare o eliminare i predefiniti di esportazione se li hai già eliminati e ricreati in questa sessione
 * La mappatura dei canali in alcuni casi non funziona per l’anteprima dello strumento di proiezione
-* L’errore di corrispondenza trama non ignora gli altri criteri alti quando l’opzione Corrispondenza per nome e l’insieme di texture selezionato sono solo attivati
+* L’aumento della risoluzione del set di texture da 2k a 4k su progetti pesanti causa la perdita di informazioni sui canali
 
 ## Stabilità
 
@@ -135,4 +144,5 @@ Questa pagina elenca tutti i problemi noti attivi presenti nella versione 12.2.0
 * `[Crash]` La creazione di testi molto lunghi nella barra multifunzione può arresto anomalo
 * `[Crash]` Ripristino della modalità di disegno dopo la perdita del dispositivo durante la esegue i baking
 * `[Crash]` Esci da Painter dopo aver annullato l’esportazione delle mappe
-* `[Crash]` Esportazione della trama con alcuni simboli speciali nel nome della fotocamera
+* `[Crash]` L&#39;esportazione della trama con alcuni simboli speciali nel nome della fotocamera può provocare un arresto anomalo
+* `[Crash]` reimporta trama dopo aver copiato il contenuto

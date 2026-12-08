@@ -2,9 +2,9 @@
 title: Versione 12.2
 description: Note sulla versione 12.2
 helpx_description: "Substance 3D Painter"
-source-git-commit: 4fa8be7a1541a441d2476bc10ddddbed39c82366
+source-git-commit: b3f1628354631ca5297217cac7895b242f8b9392
 workflow-type: tm+mt
-source-wordcount: '2068'
+source-wordcount: '2316'
 ht-degree: 0%
 ---
 
@@ -231,6 +231,35 @@ In questa versione sono state aggiunte funzioni e miglioramenti aggiuntivi:
   Per ulteriori informazioni su queste texture di motori, vedere la [pagina dedicata alla documentazione](https://experienceleague.adobe.com/it/docs/substance-3d-painter/using/content/creating-custom-effects/mesh-based-input).
 
 ## Note sulla versione
+
+### 12.2.1
+
+Data di pubblicazione: **2026/12/08**
+
+Riepilogo: **Versione secondaria**
+
+**Aggiunto:**
+
+* &lbrack;Eseguite i baking&rbrack; La visualizzazione dell&#39;errore Highpoly Matching utilizza Match-by-Name
+
+**Corretto:**
+
+* &lbrack;Arresto anomalo&rbrack; L&#39;esportazione di una trama con alcuni simboli speciali nel nome della videocamera può provocare un arresto anomalo
+* &lbrack;Arresto anomalo&rbrack;&lbrack;Saved Search&rbrack; Espansione dell&#39;elenco delle librerie mentre è selezionata una query salvata
+* &lbrack;Arresto anomalo&rbrack; eliminazione di livelli con alcune Pile livelli specifiche
+* &lbrack;Esegui i baking&rbrack; fori della geometria della gabbia quando si disegna su un&#39;Isola UV
+* &lbrack;Esegui i baking&rbrack; Cage scompare quando si passa dalla modalità gabbia Pittura alla modalità Automatica
+* &lbrack;Mac&rbrack;&lbrack;Esegui i baking&rbrack; Problema di prestazioni nella finestra della vista della modalità di esegue i baking con l&#39;uso del cage painting
+* &lbrack;Project&rbrack; Il popup Salva viene visualizzato alla chiusura anche quando il progetto non è stato modificato
+* &lbrack;Viewport&rbrack; il cursore è in ritardo nella parte inferiore della finestra della modalità di esegue i baking
+* &lbrack;Engine&rbrack; Perdita del dispositivo GPU durante il ricalcolo di Pila livelli specifica
+* &lbrack;Mac&rbrack;&lbrack;OpenPBR&rbrack; Texture gli artefatti nella finestra della vista con valori di scala del raggio sottosuperficie specifici
+* &lbrack;Libreria&rbrack; Painter può bloccarsi durante la generazione di miniature di mappe dell&#39;ambiente
+* &lbrack;Windows&rbrack;&lbrack;Nvidia&rbrack; La generazione di anteprime di pennelli e materiali può portare a un TDR.
+* &lbrack;Export&rbrack; &lbrack;USD&rbrack; L’impostazione Parete sottile è sempre disattivata quando si esportano progetti/impostazioni di OpenPBR
+* &lbrack;Export&rbrack; Sbsar esportato da un progetto utilizzando OpenPBR-up con utilizzi ASM
+* &lbrack;Python&rbrack; Problemi durante l&#39;iterazione dell&#39;elenco dei canali in seguito alle modifiche apportate agli OpenPBR
+* &lbrack;Python&rbrack; Alcune funzioni deprecate generano un avviso ma non indicano chi sono
 
 ### 12.2.0
 
