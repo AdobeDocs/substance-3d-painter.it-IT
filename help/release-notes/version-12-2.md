@@ -2,9 +2,9 @@
 title: Versione 12.2
 description: Note sulla versione 12.2
 helpx_description: "Substance 3D Painter"
-source-git-commit: b3f1628354631ca5297217cac7895b242f8b9392
+source-git-commit: e99584a9408ca079027ca196c7be434d3e73fc76
 workflow-type: tm+mt
-source-wordcount: '2316'
+source-wordcount: '2330'
 ht-degree: 0%
 ---
 
@@ -112,9 +112,7 @@ La nuova **modalità di pittura a gabbia** è uno scostamento della gabbia per p
 
   Un parametro **Intensità** nella barra degli strumenti superiore imposta il valore di scostamento applicato dal tratto. Sono disponibili anche i controlli **Dimensioni**, **Flusso**, **Opacità tratto** e **Spaziatura**, nonché un pulsante **Inverti valore**. È supportata anche la simmetria.
 
-  ![](../assets/v12-2/v12_cage_toolbar.png)
-
-  ![](../assets/v12-2/v12_cage_painting_demo.gif)
+  ![](../assets/v12-2/v12_cage_toolbar.png)![](../assets/v12-2/v12_cage_painting_demo.gif)
 
 * **Usa Riempimento poligonale per selezionare e riempire intere parti di trama**
 
@@ -241,6 +239,7 @@ Riepilogo: **Versione secondaria**
 **Aggiunto:**
 
 * &lbrack;Eseguite i baking&rbrack; La visualizzazione dell&#39;errore Highpoly Matching utilizza Match-by-Name
+* &lbrack;Performance&rbrack; Deframmenta la memoria GPU quando Painter è inattivo o sfocato
 
 **Corretto:**
 
