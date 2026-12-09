@@ -238,27 +238,27 @@ Riepilogo: **Versione secondaria**
 
 **Aggiunto:**
 
-* &amp;lbrack;Eseguite i baking&amp;rbrack; La visualizzazione dell&#39;errore Highpoly Matching utilizza Match-by-Name
-* &amp;lbrack;Performance&amp;rbrack; Deframmenta la memoria GPU quando Painter è inattivo o sfocato
+* &lbrack;Eseguite i baking&rbrack; La visualizzazione dell&#39;errore Highpoly Matching utilizza Match-by-Name
+* &lbrack;Performance&rbrack; Deframmenta la memoria GPU quando Painter è inattivo o sfocato
 
 **Corretto:**
 
-* &amp;lbrack;Arresto anomalo&amp;rbrack; L&#39;esportazione di una trama con alcuni simboli speciali nel nome della videocamera può provocare un arresto anomalo
-* &amp;lbrack;Arresto anomalo&amp;rbrack;&amp;lbrack;Saved Search&amp;rbrack; Espansione dell&#39;elenco delle librerie mentre è selezionata una query salvata
-* &amp;lbrack;Arresto anomalo&amp;rbrack; eliminazione di livelli con alcune Pile livelli specifiche
-* &amp;lbrack;Esegui i baking&amp;rbrack; fori della geometria della gabbia quando si disegna su un&#39;Isola UV
-* &amp;lbrack;Esegui i baking&amp;rbrack; Cage scompare quando si passa dalla modalità gabbia Pittura alla modalità Automatica
-* &amp;lbrack;Mac&amp;rbrack;&amp;lbrack;Esegui i baking&amp;rbrack; Problema di prestazioni nella finestra della vista della modalità di esegue i baking con l&#39;uso del cage painting
-* &amp;lbrack;Project&amp;rbrack; Il popup Salva viene visualizzato alla chiusura anche quando il progetto non è stato modificato
-* &amp;lbrack;Viewport&amp;rbrack; il cursore è in ritardo nella parte inferiore della finestra della modalità di esegue i baking
-* &amp;lbrack;Engine&amp;rbrack; Perdita del dispositivo GPU durante il ricalcolo di Pila livelli specifica
-* &amp;lbrack;Mac&amp;rbrack;&amp;lbrack;OpenPBR&amp;rbrack; Texture gli artefatti nella finestra della vista con valori di scala del raggio sottosuperficie specifici
-* &amp;lbrack;Libreria&amp;rbrack; Painter può bloccarsi durante la generazione di miniature di mappe dell&#39;ambiente
-* &amp;lbrack;Windows&amp;rbrack;&amp;lbrack;Nvidia&amp;rbrack; La generazione di anteprime di pennelli e materiali può portare a un TDR.
-* &amp;lbrack;Export&amp;rbrack; &amp;lbrack;USD&amp;rbrack; L’impostazione Parete sottile è sempre disattivata quando si esportano progetti/impostazioni di OpenPBR
-* &amp;lbrack;Export&amp;rbrack; Sbsar esportato da un progetto utilizzando OpenPBR-up con utilizzi ASM
-* &amp;lbrack;Python&amp;rbrack; Problemi durante l&#39;iterazione dell&#39;elenco dei canali in seguito alle modifiche apportate agli OpenPBR
-* &amp;lbrack;Python&amp;rbrack; Alcune funzioni deprecate generano un avviso ma non indicano chi sono
+* &lbrack;Arresto anomalo&rbrack; L&#39;esportazione di una trama con alcuni simboli speciali nel nome della videocamera può provocare un arresto anomalo
+* &lbrack;Arresto anomalo&rbrack;&lbrack;Saved Search&rbrack; Espansione dell&#39;elenco delle librerie mentre è selezionata una query salvata
+* &lbrack;Arresto anomalo&rbrack; eliminazione di livelli con alcune Pile livelli specifiche
+* &lbrack;Esegui i baking&rbrack; fori della geometria della gabbia quando si disegna su un&#39;Isola UV
+* &lbrack;Esegui i baking&rbrack; Cage scompare quando si passa dalla modalità gabbia Pittura alla modalità Automatica
+* &lbrack;Mac&rbrack;&lbrack;Esegui i baking&rbrack; Problema di prestazioni nella finestra della vista della modalità di esegue i baking con l&#39;uso del cage painting
+* &lbrack;Project&rbrack; Il popup Salva viene visualizzato alla chiusura anche quando il progetto non è stato modificato
+* &lbrack;Viewport&rbrack; il cursore è in ritardo nella parte inferiore della finestra della modalità di esegue i baking
+* &lbrack;Engine&rbrack; Perdita del dispositivo GPU durante il ricalcolo di Pila livelli specifica
+* &lbrack;Mac&rbrack;&lbrack;OpenPBR&rbrack; Texture gli artefatti nella finestra della vista con valori di scala del raggio sottosuperficie specifici
+* &lbrack;Libreria&rbrack; Painter può bloccarsi durante la generazione di miniature di mappe dell&#39;ambiente
+* &lbrack;Windows&rbrack;&lbrack;Nvidia&rbrack; La generazione di anteprime di pennelli e materiali può portare a un TDR.
+* &lbrack;Export&rbrack; &lbrack;USD&rbrack; L’impostazione Parete sottile è sempre disattivata quando si esportano progetti/impostazioni di OpenPBR
+* &lbrack;Export&rbrack; Sbsar esportato da un progetto utilizzando OpenPBR-up con utilizzi ASM
+* &lbrack;Python&rbrack; Problemi durante l&#39;iterazione dell&#39;elenco dei canali in seguito alle modifiche apportate agli OpenPBR
+* &lbrack;Python&rbrack; Alcune funzioni deprecate generano un avviso ma non indicano chi sono
 
 ### 12.2.0
 
@@ -269,45 +269,45 @@ Riepilogo: **Questo aggiornamento è una versione principale, aggiunge una nuova
 **Aggiunto:**
 
 * Eseguo i baking, pittura a gabbia
-* &amp;lbrack;Cage Painting&amp;rbrack; Creazione di un&#39;interfaccia utente di base per la Pittura della gabbia
-* &amp;lbrack;Cage Painting&amp;rbrack; Nuove opzioni di visualizzazione della gabbia
-* &amp;lbrack;Cage Painting&amp;rbrack; Strumento Selezione/Riempimento Modificabile
-* &amp;lbrack;Cage Painting&amp;rbrack; Mostra modalità Fusione nella barra degli strumenti
-* &amp;lbrack;Cage Painting&amp;brack; modifiche interfaccia utente del cursore HDR
-* &amp;lbrack;Cage Painting&amp;rbrack; shader di visualizzazione
-* &amp;lbrack;Cage Painting&amp;rbrack; Ripristina opzioni pila
+* &lbrack;Cage Painting&rbrack; Creazione di un&#39;interfaccia utente di base per la Pittura della gabbia
+* &lbrack;Cage Painting&rbrack; Nuove opzioni di visualizzazione della gabbia
+* &lbrack;Cage Painting&rbrack; Strumento Selezione/Riempimento Modificabile
+* &lbrack;Cage Painting&rbrack; Mostra modalità Fusione nella barra degli strumenti
+* &lbrack;Cage Painting&brack; modifiche interfaccia utente del cursore HDR
+* &lbrack;Cage Painting&rbrack; shader di visualizzazione
+* &lbrack;Cage Painting&rbrack; Ripristina opzioni pila
 * Miglioramenti dello strumento Riempimento poligono
-* &amp;lbrack;Polygon Fill&amp;brack; Aggiungi patch poligonale
-* &amp;lbrack;Polygon Fill&amp;brack; Aggiungi loop poligonale
-* &amp;lbrack;Polygon Fill&amp;rbrack; supporto Simmetria con loop/Patch
-* &amp;lbrack;Polygon Fill&amp;rbrack; Simmetria anteprima bordi
-* &amp;lbrack;Polygon Fill&amp;brack; Rimuovi triangoli con loop e loop parziali
-* &amp;lbrack;Polygon Fill&amp;rbrack; Wireframe visibile solo per il set di texture attivo
-* &amp;lbrack;Riempimento poligonale&amp;rbrack; evidenziazione dei bordi rossi su triangoli non selezionabili
-* &amp;lbrack;Riempimento poligonale; Non disabilitare le opzioni della modalità di riempimento
-* &amp;lbrack;Riempimento poligono&amp;rbrack; Consenti di impostare tutte le proprietà del canale con Riempimento poligono
-* &amp;blocca;Riempimento poligono&amp;nna; Riprendi tratto precedente funziona con Riempimento poligonale
-* &amp;lbrack;Riempimento poligonale; Mostra cursore non consentito su set di texture non attivi
-* &amp;blocco;Riempimento poligono&amp;rnco; Anteprima istantanea ALT
-* &amp;lbrack;Polygon Fill&amp;rbrack; Scelta rapida da tastiera per il passaggio temporaneo a Polyloop (MAIUSC+A)
-* &amp;lbrack;Riquadro di visualizzazione&amp;rbrack; Mostra set di texture/Porzione UV selezione evidenziata
-* &amp;lbrack;Viewport&amp;rbrack; Aggiungi il supporto per Trasparenza indipendente dall&#39;ordine nella finestra della vista in tempo reale
-* &amp;lbrack;Impostazioni di visualizzazione&amp;rbrack; riorganizza le impostazioni di visualizzazione in nuovi gruppi
-* &amp;lbrack;Strumento&amp;rbrack; Aggiungi il supporto per la fusione additiva con tratti pennello
-* &amp;lbrack;Strumento&amp;rbrack; Aggiungi supporto per fusione additiva con Riempimento poligonale
-* &amp;lbrack;USD&amp;rbrack; L&#39;USD esportato con mappa di opacità rende tutto trasparente in Arnold
-* &amp;lbrack;Nvidia&amp;rbrack; Aggiungi avviso sui driver Nvidia più recenti (da 616.56 a 617.14)
+* &lbrack;Polygon Fill&brack; Aggiungi patch poligonale
+* &lbrack;Polygon Fill&brack; Aggiungi loop poligonale
+* &lbrack;Polygon Fill&rbrack; supporto Simmetria con loop/Patch
+* &lbrack;Polygon Fill&rbrack; Simmetria anteprima bordi
+* &lbrack;Polygon Fill&brack; Rimuovi triangoli con loop e loop parziali
+* &lbrack;Polygon Fill&rbrack; Wireframe visibile solo per il set di texture attivo
+* &lbrack;Riempimento poligonale&rbrack; evidenziazione dei bordi rossi su triangoli non selezionabili
+* &lbrack;Riempimento poligonale; Non disabilitare le opzioni della modalità di riempimento
+* &lbrack;Riempimento poligono&rbrack; Consenti di impostare tutte le proprietà del canale con Riempimento poligono
+* &blocca;Riempimento poligono&nna; Riprendi tratto precedente funziona con Riempimento poligonale
+* &lbrack;Riempimento poligonale; Mostra cursore non consentito su set di texture non attivi
+* &blocco;Riempimento poligono&rnco; Anteprima istantanea ALT
+* &lbrack;Polygon Fill&rbrack; Scelta rapida da tastiera per il passaggio temporaneo a Polyloop (MAIUSC+A)
+* &lbrack;Riquadro di visualizzazione&rbrack; Mostra set di texture/Porzione UV selezione evidenziata
+* &lbrack;Viewport&rbrack; Aggiungi il supporto per Trasparenza indipendente dall&#39;ordine nella finestra della vista in tempo reale
+* &lbrack;Impostazioni di visualizzazione&rbrack; riorganizza le impostazioni di visualizzazione in nuovi gruppi
+* &lbrack;Strumento&rbrack; Aggiungi il supporto per la fusione additiva con tratti pennello
+* &lbrack;Strumento&rbrack; Aggiungi supporto per fusione additiva con Riempimento poligonale
+* &lbrack;USD&rbrack; L&#39;USD esportato con mappa di opacità rende tutto trasparente in Arnold
+* &lbrack;Nvidia&rbrack; Aggiungi avviso sui driver Nvidia più recenti (da 616.56 a 617.14)
 * Aggiungi nuovo input mappa motore &quot;mesh_uv_next&quot;
 * Aggiornare i baker alla versione 3.23.0
 * Aggiornamento del motore di Substance alla versione 9.6.1
 
 **Corretto:**
 
-* &amp;lbrack;Esegui i baking&amp;rbrack; Occlusione ambientale L&#39;opzione Ignora backface per nome trama non funziona
-* &amp;lbrack;Esegue i baking&amp;rbrack; &amp;lbrack;AMD&amp;rbrack; Dispositivo perso durante la esegue i baking con trame pesanti e ad alto polio
-* &amp;lbrack;Performance&amp;rbrack; Painter nasconde l&#39;utilizzo dell&#39;VRAM
-* &amp;lbrack;Viewport&amp;rbrack; texture mancanti all’apertura di progetti su schermi HDPI
-* &amp;lbrack;Strumento&amp;rbrack; Il metodo di fusione è disattivato quando si disegna in una maschera
+* &lbrack;Esegui i baking&rbrack; Occlusione ambientale L&#39;opzione Ignora backface per nome trama non funziona
+* &lbrack;Esegue i baking&rbrack; &lbrack;AMD&rbrack; Dispositivo perso durante la esegue i baking con trame pesanti e ad alto polio
+* &lbrack;Performance&rbrack; Painter nasconde l&#39;utilizzo dell&#39;VRAM
+* &lbrack;Viewport&rbrack; texture mancanti all’apertura di progetti su schermi HDPI
+* &lbrack;Strumento&rbrack; Il metodo di fusione è disattivato quando si disegna in una maschera
 * Cartelle temporanee non eliminate dopo l’esportazione in rete
-* &amp;lbrack;USD&amp;rbrack; La geometria USD esportata viene divisa lungo i bordi UV
-* &amp;lbrack;USD&amp;rbrack; Blocco durante il caricamento di USDz in formato non valido
+* &lbrack;USD&rbrack; La geometria USD esportata viene divisa lungo i bordi UV
+* &lbrack;USD&rbrack; Blocco durante il caricamento di USDz in formato non valido
